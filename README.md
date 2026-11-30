@@ -1,6 +1,6 @@
 # Foodiepedia®
 
-Foodiepedia® is a simple recipe program. It can list, search, add, edit, and
+FoodiePedia® is a simple recipe program. It can list, search, add, edit, and
 delete recipes stored in a MySQL database. If a searched dish is not in the
 database, the program opens an online recipe search in your web browser.
 
